@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Samson Association</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/donate.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>+91 7028450500</span>
+                    <span>+91 9420359173</span>
+                </div>
+                <div class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <span>samsonassociation16@gmail.com</span>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+                <span class="divider">|</span>
+                <div class="lang-select-wrap">
+                    <span data-i18n="top.language">Language</span>
+                    <select id="languageSelect" class="language-select" aria-label="Language">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                        <option value="mr">मराठी</option>
+                    </select>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="samson/samson logo.png" alt="Samson Association Logo">
+            </div>
+            <nav class="main-nav">
+                <a href="about.html" data-i18n="nav.about">ABOUT US</a>
+                <a href="work.html" data-i18n="nav.work">OUR WORK</a>
+                <a href="involved.html" data-i18n="nav.involved">GET INVOLVED</a>
+                <a href="gallery.html" data-i18n="nav.gallery">GALLERY</a>
+                <a href="contact.html" data-i18n="nav.contact">CONTACT US</a>
+            </nav>
+            <button class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-i18n="page.donate">Make a Donation</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Donate</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Donation Hero -->
+    <section class="donation-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Your Support Creates <span class="highlight">Lasting Change</span></h2>
+                <p>Every donation, no matter the size, helps us continue our mission of transforming lives through education, healthcare, and social service. Join us in building stronger, healthier communities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Your Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-amount">₹500</div>
+                    <div class="impact-description">
+                        <h3>School Supplies</h3>
+                        <p>Provides books, notebooks, and stationery for 5 students for one month</p>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-amount">₹1,000</div>
+                    <div class="impact-description">
+                        <h3>Medical Care</h3>
+                        <p>Covers basic medical checkup and medicines for 10 community members</p>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-amount">₹2,500</div>
+                    <div class="impact-description">
+                        <h3>Family Support</h3>
+                        <p>Provides food packages for 5 families for one week</p>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-amount">₹5,000</div>
+                    <div class="impact-description">
+                        <h3>Education Program</h3>
+                        <p>Sponsors a complete adult literacy program for 20 participants</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-content">
+                <div class="donation-info">
+                    <h2>Choose Your Donation</h2>
+                    <p>Select a donation amount or enter a custom amount. All donations are secure and go directly to supporting our programs.</p>
+                    
+                    <div class="donation-benefits">
+                        <h3>Why Donate to Samson Association?</h3>
+                        <ul>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                100% of donations go directly to programs
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Tax-deductible under Section 80G
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Regular updates on impact
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Transparent financial reporting
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="donation-form-container">
+                    <form class="donation-form" id="donationForm">
+                        <h3>Donation Details</h3>
+                        
+                        <div class="donation-type">
+                            <label>Donation Type</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="donationType" value="one-time" checked>
+                                    <span class="radio-custom"></span>
+                                    One-time Donation
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="donationType" value="monthly">
+                                    <span class="radio-custom"></span>
+                                    Monthly Donation
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="amount-selection">
+                            <label>Select Amount</label>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="500">₹500</button>
+                                <button type="button" class="amount-btn" data-amount="1000">₹1,000</button>
+                                <button type="button" class="amount-btn" data-amount="2500">₹2,500</button>
+                                <button type="button" class="amount-btn" data-amount="5000">₹5,000</button>
+                                <button type="button" class="amount-btn" data-amount="10000">₹10,000</button>
+                                <button type="button" class="amount-btn custom-btn">Custom</button>
+                            </div>
+                            <div class="custom-amount" style="display: none;">
+                                <input type="number" id="customAmount" placeholder="Enter amount" min="100">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="donationPurpose">Donation Purpose</label>
+                            <select id="donationPurpose" name="purpose">
+                                <option value="general">General Fund - Where needed most</option>
+                                <option value="education">Education Programs</option>
+                                <option value="healthcare">Healthcare Services</option>
+                                <option value="social">Social Services</option>
+                                <option value="religious">Religious Programs</option>
+                                <option value="emergency">Emergency Relief</option>
+                            </select>
+                        </div>
+                        
+                        <h3>Personal Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="donorFirstName">First Name *</label>
+                                <input type="text" id="donorFirstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="donorLastName">Last Name *</label>
+                                <input type="text" id="donorLastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="donorEmail">Email Address *</label>
+                                <input type="email" id="donorEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="donorPhone">Phone Number *</label>
+                                <input type="tel" id="donorPhone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="donorAddress">Address</label>
+                            <textarea id="donorAddress" name="address" rows="3" placeholder="Your address (for tax receipt)"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="donorPan">PAN Number</label>
+                            <input type="text" id="donorPan" name="pan" placeholder="For tax deduction certificate">
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="donorUpdates" name="updates" checked>
+                                <span class="checkmark"></span>
+                                I would like to receive updates about how my donation is being used
+                            </label>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="donorAnonymous" name="anonymous">
+                                <span class="checkmark"></span>
+                                I prefer to remain anonymous
+                            </label>
+                        </div>
+                        
+                        <div class="donation-summary">
+                            <div class="summary-row">
+                                <span>Donation Amount:</span>
+                                <span id="summaryAmount">₹0</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Processing Fee:</span>
+                                <span>₹0</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total:</span>
+                                <span id="summaryTotal">₹0</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary donate-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                            Proceed to Payment
+                        </button>
+                        
+                        <div class="security-note">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                            <span>Your donation is secure and encrypted. We never store your payment information.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+    </section>
+
+    <!-- Other Ways to Give -->
+    <section class="other-ways-section">
+        <div class="container">
+            <h2 class="section-title">Other Ways to Give</h2>
+            <div class="ways-grid">
+                <div class="way-card">
+                    <div class="way-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27,6.96 12,12.01 20.73,6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Corporate Sponsorship</h3>
+                    <p>Partner with us through corporate social responsibility programs and make a larger impact.</p>
+                    <a href="contact.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                
+                <div class="way-card">
+                    <div class="way-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+                        </svg>
+                    </div>
+                    <h3>In-Kind Donations</h3>
+                    <p>Donate goods, services, or equipment that directly support our programs and beneficiaries.</p>
+                    <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+                
+                <div class="way-card">
+                    <div class="way-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Memorial Donations</h3>
+                    <p>Honor the memory of a loved one by making a donation in their name to support our cause.</p>
+                    <a href="contact.html" class="btn btn-secondary">Make Memorial Gift</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bank Details -->
+    <section class="bank-details-section">
+        <div class="container">
+            <h2 class="section-title">Direct Bank Transfer</h2>
+            <div class="bank-details">
+                <div class="bank-info">
+                    <h3>For Direct Bank Transfers</h3>
+                    <p>You can also make donations directly to our bank account. Please send us the transaction details for acknowledgment.</p>
+                    
+                    <div class="bank-details-card">
+                        <div class="detail-row">
+                            <span class="label">Account Name:</span>
+                            <span class="value">Samson Association</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Account Number:</span>
+                            <span class="value">925020002636902</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Bank Name:</span>
+                            <span class="value">Axis Bank</span>
+                        </div>
+                        
+                        <div class="detail-row">
+                            <span class="label">IFSC Code:</span>
+                            <span class="value">UTIB0004388</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <p class="bank-note">
+                        <strong>Note:</strong> After making a bank transfer, please email us at samsonassociation16@gmail.com with your transaction details to receive your tax receipt.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="samson/samson logo.png" alt="Samson Association Logo">
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="donate.html">Donations</a>
+                    <a href="work.html">Our Work</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <a href="contact.html">Help Center</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#status">Status</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <address>Siddhivinayak Heights, Flat No. S-1, Second Floor, Shivam Colony, Behind New Palace, Mali Mala, Kolhapur, 416 003, Maharashtra</address>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <span>samsonassociation16@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+917028450500">+91 7028450500</a><br>
+                        <a href="tel:+919420359173">+91 9420359173</a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copyright Bar -->
+    <div class="copyright">
+        <p>Copyright 2025 Unity in Action All Rights Reserved</p>
+    </div>
+
+    <script src="scripts/i18n.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/donate.js"></script>
+</body>
+</html>
